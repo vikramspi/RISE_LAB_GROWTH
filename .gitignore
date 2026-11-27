@@ -1,0 +1,16 @@
+# Working folders kept locally, not part of the submission
+_backup_old_screenshot_deck/
+deck_new_screenshots/
+
+# Local tool settings
+.claude/
+.vercel/
+
+# OS / editor / Python clutter
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*

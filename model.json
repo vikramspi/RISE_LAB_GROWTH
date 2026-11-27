@@ -1,0 +1,348 @@
+{
+ "evidence": {
+  "Warm Partner Introductions": {
+   "brands": 8,
+   "conversations": 8,
+   "opps": 9,
+   "proposals": 9,
+   "won": 8,
+   "value": 785000.0,
+   "open_value": 0
+  },
+  "Creator Network Referrals": {
+   "brands": 19,
+   "conversations": 19,
+   "opps": 9,
+   "proposals": 9,
+   "won": 9,
+   "value": 785000.0,
+   "open_value": 0
+  },
+  "Partner Interest Form": {
+   "brands": 17,
+   "conversations": 17,
+   "opps": 7,
+   "proposals": 7,
+   "won": 7,
+   "value": 670000.0,
+   "open_value": 0
+  },
+  "Brand Discovery Email": {
+   "brands": 91,
+   "conversations": 34,
+   "opps": 11,
+   "proposals": 7,
+   "won": 0,
+   "value": 0,
+   "open_value": 490000.0
+  },
+  "Brand Leader LinkedIn": {
+   "brands": 37,
+   "conversations": 30,
+   "opps": 12,
+   "proposals": 8,
+   "won": 0,
+   "value": 0,
+   "open_value": 530000.0
+  },
+  "Past Conversation Revival": {
+   "brands": 20,
+   "conversations": 10,
+   "opps": 10,
+   "proposals": 6,
+   "won": 0,
+   "value": 0,
+   "open_value": 420000.0
+  }
+ },
+ "y2025": {
+  "confirmed": 24,
+  "value": 2240000.0,
+  "avg_deal": 93333,
+  "median_cycle_days": 16.0,
+  "cycle_days": [
+   5,
+   15,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   17,
+   19,
+   19
+  ],
+  "owners": {
+   "Kabir Shah": 126,
+   "Nisha Rao": 19,
+   "Riya Kapoor": 35
+  },
+  "won_by_owner": {
+   "Nisha Rao": 9,
+   "Riya Kapoor": 10,
+   "Meera Iyer": 5
+  },
+  "targets": [
+   {
+    "effective_at": "2025-01-15 09:00:00",
+    "qualified_brands_goal": 40.0,
+    "confirmed_partnerships_goal": 20.0,
+    "target_version": "Sponsor launch plan"
+   },
+   {
+    "effective_at": "2025-03-15 09:00:00",
+    "qualified_brands_goal": 55.0,
+    "confirmed_partnerships_goal": 28.0,
+    "target_version": "Sponsor revised plan"
+   }
+  ]
+ },
+ "channels": [
+  {
+   "key": "renew",
+   "name": "Renewals + upgrades (2025 partners)",
+   "evidence": "24 partners signed in 2025; they already know the ROI",
+   "base": {
+    "prospects": 24,
+    "conv": 0.9,
+    "prop": 0.85,
+    "win": 0.7,
+    "deal": 110000
+   },
+   "stretch": {
+    "prospects": 24,
+    "conv": 0.95,
+    "prop": 0.9,
+    "win": 0.8,
+    "deal": 130000
+   },
+   "calc": {
+    "base": {
+     "conversations": 21.6,
+     "proposals": 18.4,
+     "deals": 12.9,
+     "signed": 1413720,
+     "cash": 1272348
+    },
+    "stretch": {
+     "conversations": 22.8,
+     "proposals": 20.5,
+     "deals": 16.4,
+     "signed": 2134080,
+     "cash": 2027376
+    }
+   }
+  },
+  {
+   "key": "warm",
+   "name": "Warm intros (alumni + partner referrals)",
+   "evidence": "2025: 8/9 proposals won from 8 brands",
+   "base": {
+    "prospects": 35,
+    "conv": 0.85,
+    "prop": 0.7,
+    "win": 0.65,
+    "deal": 95000
+   },
+   "stretch": {
+    "prospects": 50,
+    "conv": 0.9,
+    "prop": 0.85,
+    "win": 0.82,
+    "deal": 105000
+   },
+   "calc": {
+    "base": {
+     "conversations": 29.8,
+     "proposals": 20.8,
+     "deals": 13.5,
+     "signed": 1285944,
+     "cash": 1157349
+    },
+    "stretch": {
+     "conversations": 45.0,
+     "proposals": 38.2,
+     "deals": 31.4,
+     "signed": 3293325,
+     "cash": 3128659
+    }
+   }
+  },
+  {
+   "key": "creator",
+   "name": "Creator & community referrals",
+   "evidence": "2025: 9/19 brands became deals-in-play, 9/9 won",
+   "base": {
+    "prospects": 40,
+    "conv": 0.85,
+    "prop": 0.47,
+    "win": 0.73,
+    "deal": 85000
+   },
+   "stretch": {
+    "prospects": 60,
+    "conv": 0.9,
+    "prop": 0.5,
+    "win": 0.91,
+    "deal": 95000
+   },
+   "calc": {
+    "base": {
+     "conversations": 34.0,
+     "proposals": 16.0,
+     "deals": 11.7,
+     "signed": 991559,
+     "cash": 892403
+    },
+    "stretch": {
+     "conversations": 54.0,
+     "proposals": 27.0,
+     "deals": 24.6,
+     "signed": 2334150,
+     "cash": 2217442
+    }
+   }
+  },
+  {
+   "key": "inbound",
+   "name": "Inbound (sponsor page + fest aggregators)",
+   "evidence": "2025: 7/17 inbound brands reached proposal, 7/7 won",
+   "base": {
+    "prospects": 35,
+    "conv": 0.95,
+    "prop": 0.41,
+    "win": 0.71,
+    "deal": 90000
+   },
+   "stretch": {
+    "prospects": 55,
+    "conv": 1.0,
+    "prop": 0.45,
+    "win": 0.89,
+    "deal": 100000
+   },
+   "calc": {
+    "base": {
+     "conversations": 33.2,
+     "proposals": 13.6,
+     "deals": 9.7,
+     "signed": 871117,
+     "cash": 784005
+    },
+    "stretch": {
+     "conversations": 55.0,
+     "proposals": 24.8,
+     "deals": 22.0,
+     "signed": 2202750,
+     "cash": 2092612
+    }
+   }
+  },
+  {
+   "key": "consortium",
+   "name": "Mumbai Fest Consortium (title + associate)",
+   "evidence": "New: bundled reach of 4 Mumbai fests for national brands",
+   "base": {
+    "prospects": 12,
+    "conv": 0.5,
+    "prop": 0.5,
+    "win": 0.3,
+    "deal": 600000
+   },
+   "stretch": {
+    "prospects": 18,
+    "conv": 0.6,
+    "prop": 0.6,
+    "win": 0.4,
+    "deal": 800000
+   },
+   "calc": {
+    "base": {
+     "conversations": 6.0,
+     "proposals": 3.0,
+     "deals": 0.9,
+     "signed": 540000,
+     "cash": 486000
+    },
+    "stretch": {
+     "conversations": 10.8,
+     "proposals": 6.5,
+     "deals": 2.6,
+     "signed": 2073600,
+     "cash": 1969920
+    }
+   }
+  },
+  {
+   "key": "cold",
+   "name": "Cold email / LinkedIn / revival",
+   "evidence": "2025: 0 of 33 cold opportunities closed (148 brands touched)",
+   "base": {
+    "prospects": 0,
+    "conv": 0,
+    "prop": 0,
+    "win": 0,
+    "deal": 0
+   },
+   "stretch": {
+    "prospects": 0,
+    "conv": 0,
+    "prop": 0,
+    "win": 0,
+    "deal": 0
+   },
+   "calc": {
+    "base": {
+     "conversations": 0,
+     "proposals": 0,
+     "deals": 0,
+     "signed": 0,
+     "cash": 0
+    },
+    "stretch": {
+     "conversations": 0,
+     "proposals": 0,
+     "deals": 0,
+     "signed": 0,
+     "cash": 0
+    }
+   }
+  }
+ ],
+ "totals": {
+  "base": {
+   "prospects": 146,
+   "conversations": 124.6,
+   "proposals": 71.8,
+   "deals": 48.6,
+   "signed": 5102339.5,
+   "cash": 4592105.5
+  },
+  "stretch": {
+   "prospects": 207,
+   "conversations": 187.6,
+   "proposals": 117.0,
+   "deals": 97.0,
+   "signed": 12037905.0,
+   "cash": 11436009.8
+  }
+ },
+ "collect": {
+  "base": 0.9,
+  "stretch": 0.95
+ }
+}
