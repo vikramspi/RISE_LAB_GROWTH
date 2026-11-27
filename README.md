@@ -2,6 +2,9 @@
 
 **Author:** Vikram Rajendraprasad Kanaujiya
 **Deliverables:** `Vikram_Rajendraprasad_Kanaujiya_22MF3IM21_RISA_Growth_APM.pdf` (3 slides), the working product in `app/`, and this README.
+**Live app:** https://riselabgrowth-app.vercel.app/ (public, no login; works on desktop, tablet and mobile)
+
+> **Important: to use the AI chatbot, enter your own Gemini API key.** The dashboard and management tools work without a key. The AI Growth Analyst needs one. Get a free key at https://aistudio.google.com/apikey, then paste it into **AI settings** (top right; the ⚙ gear icon on a phone). The default model is `gemini-3.1-flash-lite`, which works with the free tier. The key is stored only in your browser.
 
 ---
 
@@ -195,11 +198,11 @@ python -m http.server 8765 --directory app
 2. Paste it into **AI settings** (top right). It is stored only in your browser.
 3. The default model is `gemini-3.1-flash-lite` and can be changed in the same dialog.
 
-**Deploy a public link (free):**
+**Live deployment (Vercel):** https://riselabgrowth-app.vercel.app/
 
-1. Go to https://app.netlify.com/drop and drag the **`app` folder** onto the page. You get a public URL within a minute. (Vercel also works: `npx vercel app`.)
-2. So reviewers don't need their own key, put a key in `app/config.js` (`geminiKey: "..."`) before uploading.
-3. In Google Cloud Console → Credentials → that key → *Application restrictions: Websites*, add your Netlify URL so the key can't be used elsewhere.
+1. The repository is connected to Vercel (Hobby, free). Every push to `main` redeploys automatically.
+2. Vercel settings: **Root Directory `app`**, Framework Preset *Other*, no build command. The app is static files only.
+3. No API key ships with the deployment (`app/config.js` has `geminiKey: ""`). Each evaluator enters their own Gemini key in **AI settings**, as described above.
 
 **Reproduce the numbers:**
 
@@ -217,6 +220,7 @@ python -m http.server 8765 --directory app
 | Analysis | Python 3.14 + openpyxl |
 | App | Vanilla JS, Chart.js 4 (CDN), Google Gemini API (`generateContent` with function calling), browser localStorage |
 | Deck | HTML/CSS/SVG charts, printed to PDF with headless Chrome |
+| Hosting | GitHub + Vercel (Hobby plan), static deployment of `app/` |
 | Development | Built with Claude (Anthropic). All numbers were re-computed in code and cross-checked between the Python model and the JS engine. |
 
 All tools are on free tiers.
@@ -252,7 +256,7 @@ All tools are on free tiers.
 ## 9. Known limitations
 
 - **Single-user persistence.** Data is stored in the browser (localStorage), so each reviewer's edits are local. Export and import move state between machines. Supabase would be the next step for shared, multi-user data.
-- **The API key is visible in the browser.** Restrict it by website as described in section 6.
+- **The AI chatbot needs the user's own Gemini key.** No key ships with the app, so each evaluator enters a free key in **AI settings**. It is stored only in their browser (localStorage) and sent only to Google's Gemini API.
 - **2026 figures are model assumptions.** The win rates rest on small 2025 samples (n = 7–9 per channel), so they are smoothed and haircut.
 - **Simulated data** (budgets, ledger, tasks) is illustrative. The labels in the app keep it separate from sourced facts.
 - **Quality varies with the model.** The default is `gemini-3.1-flash-lite` for speed (2–10 s per answer), with automatic fallback to `gemini-3.5-flash`, `gemini-flash-latest` and `gemini-3.8-flash` when a model is busy or retired. Free-tier models can occasionally misread an ambiguous question; the tools themselves are deterministic.
